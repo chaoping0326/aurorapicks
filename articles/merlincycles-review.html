@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merlin Cycles: erst die Größe, dann das Rad, dann das Zubehör | AuroraPicks Reviews</title>
+    <meta name="description" content="Räder werden in Etappen gekauft: erst Maße und Geometrie, dann der Rahmen, dann Kontaktpunkte, zuletzt Computer und Kleidung. Die Reihenfolge spart Geld.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-deep: #0A0617;
+            --glass: rgba(255,255,255,0.06);
+            --glass-border: rgba(255,255,255,0.15);
+            --violet: #A78BFA;
+            --pink: #F472B6;
+            --cyan: #7DE3F4;
+            --text: #ECE9F7;
+            --muted: #9B94B8;
+            --grad: linear-gradient(100deg, #A78BFA 0%, #F472B6 45%, #7DE3F4 100%);
+            --transition: all 0.35s ease;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Space Grotesk', sans-serif; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(10,6,23,0.6);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo {
+            font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700;
+            text-decoration: none;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .nav-links a { color: var(--muted); text-decoration: none; margin-left: 30px; font-size: 15px; transition: var(--transition); }
+        .nav-links a:hover { color: var(--cyan); }
+        .article-wrap { max-width: 820px; margin: 60px auto; }
+        .post-meta { color: var(--cyan); font-size: 14px; margin-bottom: 20px; }
+        .article-wrap h1 { font-size: 42px; line-height: 1.25; margin-bottom: 30px; color: #fff; }
+        .article-body p { font-size: 17px; margin-bottom: 22px; }
+        .article-body h2 {
+            font-size: 27px; margin: 44px 0 20px;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 40px 0; padding: 30px;
+            background: var(--glass); border: 1px solid var(--glass-border); border-radius: 16px;
+        }
+        .pros h3 { color: #7DE3F4; margin-bottom: 14px; }
+        .cons h3 { color: #F472B6; margin-bottom: 14px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 6px; }
+        .buy-block {
+            text-align: center; padding: 44px;
+            background: var(--glass); border: 1px solid rgba(244,114,182,0.4);
+            border-radius: 18px; margin: 50px 0;
+        }
+        .buy-block h3 { margin-bottom: 16px; font-size: 26px; color: #fff; }
+        .buy-block p { color: var(--muted); margin-bottom: 8px; }
+        .btn-grad {
+            display: inline-block; margin-top: 18px; padding: 16px 44px;
+            background: var(--grad); color: #0A0617; text-decoration: none;
+            font-weight: 700; border-radius: 40px; transition: var(--transition);
+        }
+        .btn-grad:hover { transform: translateY(-3px); box-shadow: 0 12px 34px rgba(244,114,182,0.4); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 26px; margin-bottom: 24px; color: #fff; }
+        .related-posts a { color: var(--cyan); text-decoration: none; display: block; margin-bottom: 8px; }
+        .related-posts a:hover { text-shadow: 0 0 14px rgba(125,227,244,0.6); }
+        footer {
+            border-top: 1px solid var(--glass-border); padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { color: #fff; margin-bottom: 18px; font-size: 16px; }
+        .footer-col p { color: var(--muted); font-size: 14px; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--pink); }
+        .copyright { text-align: center; color: var(--muted); font-size: 13px; padding-top: 18px; border-top: 1px solid var(--glass-border); }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:30px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">AuroraPicks</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 2, 2026 | Category: Cycling</div>
+    <h1>Merlin Cycles: erst die Größe, dann das Rad, dann das Zubehör</h1>
+
+    <div class="article-body">
+        <p>Der teuerste Fehler bei <strong>Merlin Cycles</strong> steht selten im Warenkorb. Er steht im Feld daneben: Rahmengröße. Ein Rad in der falschen Größe lässt sich mit keiner Schaltgruppe, keinem Laufradsatz und keinem Computer retten, und deshalb beginnt die Reihenfolge nicht beim Rad, sondern beim Maßband.</p>
+        <h2>Die Größe kommt vor dem Modell</h2>
+        <p>Ein Laden, der Rennräder, Gravel- und Mountainbikes führt und daneben Reifen, Bremsen, Bekleidung und Ersatzteile, verleitet zum Querschnittskauf: hier ein Angebot, dort ein Bestseller, und am Ende steht ein Rad im Flur, an dem drei Dinge fehlen und eines nicht passt. Sinnvoller ist eine Reihenfolge, in der jede Position die nächste begrenzt. Zuerst die Körpermaße, dann die Geometrie, dann das Rad, und erst danach alles, was man daran schraubt. Wer so kauft, kauft weniger, aber das Wenige passt.</p>
+        <h2>Sechs Schritte, in dieser Reihenfolge</h2>
+        <p>Die Tabelle ist absichtlich nüchtern. Sie sagt nicht, was Spaß macht, sondern was in welcher Reihenfolge bezahlt wird. Preise stehen auf den jeweiligen Produktseiten; sie ändern sich mit Aktion und Wechselkurs, und nur dort stimmen sie.</p>
+        <table>
+            <thead><tr><th>Schritt</th><th>Was dazugehört</th><th>Woran man es vorher prüft</th><th>Preis</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. Maße</td><td>Schrittlänge, Rumpf-, Arm- und Schulterlänge</td><td>Zu zweit, barfuß, morgens messen. Diese Zahlen ändern sich nicht, das Rad schon.</td><td>kostenlos</td></tr>
+            <tr>
+            <td>2. Geometrie</td><td>Stack, Reach, Oberrohr und Überstandshöhe der Kandidaten</td><td>Mit den Zahlen des eigenen, passenden Rades vergleichen</td><td>kostenlos</td></tr>
+            <tr>
+            <td>3. Das Rad</td><td>Rennrad, Gravel oder Mountainbike, Größe nach Reach statt nach Buchstaben</td><td>Sitzlänge prüfen: zu lang heißt Nacken nach drei Stunden</td><td>Preis auf der Produktseite</td></tr>
+            <tr>
+            <td>4. Kontaktpunkte</td><td>Pedale, Schuhe, Sattel, Griffe, Lenkerband</td><td>Direkt nach dem Rad, aber vor jedem Tuning-Teil</td><td>Preis auf der Produktseite</td></tr>
+            <tr>
+            <td>5. Verschleiß</td><td>Bremsbeläge, Scheiben, Reifen, Dichtmilch, Kette</td><td>Was das neue Rad nicht in Reserve mitbringt</td><td>Preis auf der Produktseite</td></tr>
+            <tr>
+            <td>6. Computer und Kleidung</td><td>GPS-Computer, Trikots, Weste, Regenjacke</td><td>Zuletzt: es fährt auch ohne</td><td>Preis auf der Produktseite</td></tr>
+            </tbody>
+        </table>
+        <p>Das gesamte Sortiment und die aktuellen Preise: <a href="https://www.linkbux.com/track/ed6d8eprRrHytnc_bN_bT9YqXXi5OAN26VRaO3O_a1iawQSp_aC4xVB8_axDxjWQUgtIzVFlowhJgHIPykQ_c_c?url=https%3A%2F%2Fwww.merlincycles.com" target="_blank" rel="sponsored nofollow noopener">Shop Merlin Cycles</a>.</p>
+        <h2>Rahmengröße in drei Zahlen</h2>
+        <p>Drei Zahlen entscheiden mehr als jede Größentabelle. Stack ist die Höhe, Reach die Länge; zusammen beschreiben sie, wie tief und wie lang man sitzt. Das Oberrohr allein sagt wenig, weil Vorbau und Lenker viel ausgleichen, der Reach sagt es genauer. Und die Überstandshöhe entscheidet, ob man im Gelände noch sicher absteigt. Wer nur eine Zahl prüfen will, prüft den Reach des eigenen Rades und sucht den Rahmen, der innerhalb von etwa einem Zentimeter liegt.</p>
+        <p>Buchstaben lügen. Ein M ist bei einem Hersteller 54 Zentimeter Oberrohr lang und beim nächsten 56, und Größenempfehlungen sind ein Startpunkt, keine Zusage. Vergleichen Sie die Geometrietabelle des neuen Rahmens mit dem Rad, auf dem Sie sich wohlfühlen, statt die Größe vom alten Aufkleber zu übernehmen. Bei Gravel und Mountainbike zählt zusätzlich die Überstandshöhe: ein Rahmen, auf dem man mit beiden Fußsohlen flach aufkommt, ist im Gelände mehr wert als zwei Zentimeter weniger Reach. Und wer zwischen zwei Größen steht, nimmt die kleinere nur dann, wenn der Stack noch passt — ein zu kurzer Vorbau ist billiger zu tauschen als ein zu niedriges Steuerrohr.</p>
+        <h2>Angebote und Bestseller richtig lesen</h2>
+        <p>Die Startseite führt This Week's Special Offers und Best Sellers, dazu Etiketten wie New, Sale und Price Drop. Das ist eine Rangliste der Nachfrage, keine Empfehlung für den eigenen Fall. Ein Preisabfall bei einem Teil, das man nicht braucht, ist eine Ausgabe mit freundlicherem Preisschild. Nützlich ist die Reihenfolge andersherum: erst die Liste der Positionen, die das Rad noch braucht, dann in den Angeboten nachsehen, ob eine davon dabei ist. Alles andere ist Sammlung, nicht Aufbau.</p>
+        <h2>Der zweite Kauf: Verschleiß und Kontaktpunkte</h2>
+        <p>Zwischen Rad und Zubehör liegt die Position, die den Unterschied macht und am wenigsten Prestige hat: Kontaktpunkte. Pedale und Schuhe gehören in dieselbe Bestellung, weil das Cleat-System beide aneinanderbindet; ein Pedal, zu dem es den Schuh nicht in der eigenen Größe gibt, ist ein Fehlkauf mit Ansage. Beim Mountainbike kommen Griffe und ein zweiter Satz Bremsbeläge dazu, beim Rennrad ein zweites Lenkerband. Ein Bremsenset wie das <strong>Sram Code R</strong> für vorn und hinten ist die Art von Position, die man vorher kauft und nicht dann, wenn es auf der Abfahrt quietscht. Und bei tubeless: Reifen plus Dichtmilch plus Ventile in einer Bestellung, sonst steht das Rad eine Woche.</p>
+        <h2>Was warten kann</h2>
+        <ul>
+            <li>Ein GPS-Computer. Ein Garmin am Lenker macht niemanden schneller. Erst kaufen, wenn die Strecken länger werden als der Handyakku hält — und dann mit Karte, die auch ohne Netz funktioniert.</li>
+            <li>Der zweite Laufradsatz. Er ist die teuerste Art, ein Rad zu verändern, und die letzte, die man braucht. Reifen zuerst, Laufräder später.</li>
+            <li>Bekleidung nach Rabatt statt nach Jahreszeit. Eine Weste aus dem Winterkatalog liegt im Juli im Schrank, auch wenn sie 40 Prozent billiger war.</li>
+            <li>Tuning-Teile mit Gramm-Angabe. Sie ändern das Gewicht und selten die Fahrt; die Position, die die Fahrt ändert, ist der Sattel.</li>
+            <li>Werkzeug, das nur eine Schraube kann. Ein Inbussatz und ein Drehmomentschlüssel decken mehr ab als fünf Spezialschlüssel für ein Rad, das man noch nicht hat.</li>
+        </ul>
+        <blockquote><p>Das Rad ist die einzige Position, die man nicht nachbessern kann. Alles andere lässt sich nachkaufen, nachstellen oder ersetzen — die Größe nicht.</p></blockquote>
+        <h2>Erst das Rad, dann die Kontaktpunkte, dann der Rest</h2>
+        <p>Bleibt die Frage nach dem Rahmen selbst. Rennrad, Gravel oder Mountainbike ist keine Geschmacksfrage, sondern eine Frage des Weges: Wenn 80 Prozent der Fahrten auf Asphalt liegen und der Rest auf Schotter, ist ein Gravelrad die ehrlichere Antwort als zwei Räder. Wenn das Gelände wirklich Gelände ist, entscheidet die Federung, nicht die Gruppe. Und wenn das Rad das ganze Jahr im Regen steht, entscheidet die Aufnahme für Schutzbleche mehr als das Gewicht. Die Seite führt alle drei Kategorien, dazu die passende Bekleidung und ein Cycle-to-Work-Programm, das für Angestellte in UK oft der Unterschied zwischen einem Rad und keinem ist. Versandkosten und Freigrenzen stehen auf der Versandseite, die Bedingungen für Rückgaben daneben — beides vor dem Kauf lesen, nicht danach.</p>
+        <p>Ein vernünftiger erster Einkauf besteht aus dem Rad in der geprüften Größe, Pedalen und Schuhen, einem Satz Reifen mit Dichtmilch und einem Satz Bremsbeläge in Reserve. Das ist kein aufregender Warenkorb, und genau deshalb funktioniert er: Nach zwei Wochen steht ein Rad da, das passt und fährt, statt eines Rahmens, auf den noch drei Bestellungen warten. Alles, was in der Tabelle unter Position fünf und sechs steht, kommt von selbst, sobald die ersten Kilometer gefahren sind — und dann weiß man auch, welche Position wirklich fehlt.</p>
+        <div class="buy-block">
+            <p><a class="btn-grad" href="https://www.linkbux.com/track/ed6d8eprRrHytnc_bN_bT9YqXXi5OAN26VRaO3O_a1iawQSp_aC4xVB8_axDxjWQUgtIzVFlowhJgHIPykQ_c_c?url=https%3A%2F%2Fwww.merlincycles.com" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Die Größe bleibt dieselbe, auch wenn die Angebote wechseln. Wer mit dem Maßband anfängt, kann den Rest des Jahres in Ruhe zusehen, wie die Preise wandern, ohne den Aufbau zu gefährden. Wer mit dem Angebot anfängt, kauft am Ende zweimal Rad.</p>
+        <p style="font-size:13px;color:#888;">Merlin Cycles 的內容與價格以官網即時顯示為準（<a href="https://www.linkbux.com/track/ed6d8eprRrHytnc_bN_bT9YqXXi5OAN26VRaO3O_a1iawQSp_aC4xVB8_axDxjWQUgtIzVFlowhJgHIPykQ_c_c?url=https%3A%2F%2Fwww.merlincycles.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>AuroraPicks Reviews</h4>
+                <p>Independent product journalism for tech, wellness and everyday gear across North America and Europe. Full honesty, zero hype.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Audio & Tech</a>
+                <a href="#">Health & Wellness</a>
+                <a href="#">Kitchen & Home</a>
+                <a href="#">Everyday Carry</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 AuroraPicks Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

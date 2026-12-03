@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ming Wang: Building a Knit Wardrobe From Four Pieces | AuroraPicks Reviews</title>
+    <meta name="description" content="Plus-size knit tanks from $155, straight-leg pants at $215 and a $295 jacquard jacket: which pieces work as a system and which are one-off buys.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-deep: #0A0617;
+            --glass: rgba(255,255,255,0.06);
+            --glass-border: rgba(255,255,255,0.15);
+            --violet: #A78BFA;
+            --pink: #F472B6;
+            --cyan: #7DE3F4;
+            --text: #ECE9F7;
+            --muted: #9B94B8;
+            --grad: linear-gradient(100deg, #A78BFA 0%, #F472B6 45%, #7DE3F4 100%);
+            --transition: all 0.35s ease;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Space Grotesk', sans-serif; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(10,6,23,0.6);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo {
+            font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700;
+            text-decoration: none;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .nav-links a { color: var(--muted); text-decoration: none; margin-left: 30px; font-size: 15px; transition: var(--transition); }
+        .nav-links a:hover { color: var(--cyan); }
+        .article-wrap { max-width: 820px; margin: 60px auto; }
+        .post-meta { color: var(--cyan); font-size: 14px; margin-bottom: 20px; }
+        .article-wrap h1 { font-size: 42px; line-height: 1.25; margin-bottom: 30px; color: #fff; }
+        .article-body p { font-size: 17px; margin-bottom: 22px; }
+        .article-body h2 {
+            font-size: 27px; margin: 44px 0 20px;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 40px 0; padding: 30px;
+            background: var(--glass); border: 1px solid var(--glass-border); border-radius: 16px;
+        }
+        .pros h3 { color: #7DE3F4; margin-bottom: 14px; }
+        .cons h3 { color: #F472B6; margin-bottom: 14px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 6px; }
+        .buy-block {
+            text-align: center; padding: 44px;
+            background: var(--glass); border: 1px solid rgba(244,114,182,0.4);
+            border-radius: 18px; margin: 50px 0;
+        }
+        .buy-block h3 { margin-bottom: 16px; font-size: 26px; color: #fff; }
+        .buy-block p { color: var(--muted); margin-bottom: 8px; }
+        .btn-grad {
+            display: inline-block; margin-top: 18px; padding: 16px 44px;
+            background: var(--grad); color: #0A0617; text-decoration: none;
+            font-weight: 700; border-radius: 40px; transition: var(--transition);
+        }
+        .btn-grad:hover { transform: translateY(-3px); box-shadow: 0 12px 34px rgba(244,114,182,0.4); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 26px; margin-bottom: 24px; color: #fff; }
+        .related-posts a { color: var(--cyan); text-decoration: none; display: block; margin-bottom: 8px; }
+        .related-posts a:hover { text-shadow: 0 0 14px rgba(125,227,244,0.6); }
+        footer {
+            border-top: 1px solid var(--glass-border); padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { color: #fff; margin-bottom: 18px; font-size: 16px; }
+        .footer-col p { color: var(--muted); font-size: 14px; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--pink); }
+        .copyright { text-align: center; color: var(--muted); font-size: 13px; padding-top: 18px; border-top: 1px solid var(--glass-border); }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:30px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">AuroraPicks</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 4, 2026 | Category: Lifestyle</div>
+    <h1>Ming Wang: Building a Knit Wardrobe From Four Pieces</h1>
+
+    <div class="article-body">
+        <p>Knitwear sold as separates usually turns out to be a collection of unrelated garments that happen to share a fabric. The Ming Wang plus-size range is the opposite: a tank, a pant, a skirt and a dress in the same knit family, priced close enough together that the question is not which one you can afford but which four make a wardrobe. That is a more interesting decision, and it is the one worth planning.</p>
+        <h2>The Pieces Work as a System</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>Role in the wardrobe</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Scoop Neck Knit Tank, White</td><td>$155</td><td>The base layer, cheapest entry</td></tr>
+            <tr>
+            <td>Mid-Length Scoop Neck Knit Tank, Black</td><td>$160</td><td>The same job in the darker tone</td></tr>
+            <tr>
+            <td>Plus Size Knit Straight-Leg Pants</td><td>$215</td><td>The anchor bottom</td></tr>
+            <tr>
+            <td>Below the Knee Straight Knit Skirt, Black</td><td>$185</td><td>The second bottom, same tops</td></tr>
+            <tr>
+            <td>Sleeveless Sheath Knit Dress</td><td>$250</td><td>One piece that replaces two</td></tr>
+            <tr>
+            <td>Brushstroke Woven Jacquard Jacket</td><td>$295</td><td>The statement layer</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkbux.com/track/494fbhb9AJlBgmYh56XPejyAsCBM81y2x8akm5flI0YngUsDduKKxmBaz8NIuOx180piN4aGEUMnxco_aK7I_c?url=https%3A%2F%2Fwww.mingwangknits.com" target="_blank" rel="sponsored nofollow noopener">Shop Mingwang</a>.</p>
+        <h2>Start With the Tank and the Pants</h2>
+        <p>A tank at $155 or $160 plus straight-leg pants at $215 is the core of the range, and it is the combination that tells you whether the fabric and the cut suit you. Buy those two first, wear them together twice, and then decide about everything else. The tank is also the piece that determines how the rest behaves: if the knit feels right at the shoulder and the armhole, the dress and the skirt in the same fabric will feel right too.</p>
+        <p>The two bottoms are deliberately close in price — $185 for the below-the-knee straight skirt, $215 for the straight-leg pants — and they share the same tops. Choose the skirt if the wardrobe is already trouser-heavy and the office allows it, the pants if not. Buying both at once is a reasonable move only if you have already worn the tank and know the fabric works for you.</p>
+        <h2>The Dresses at $250 Replace Two Purchases</h2>
+        <p>The crew neck knit tank dress and the sleeveless sheath knit dress both sit at $250, which is more than a tank and a skirt but less than a tank, a skirt and the decisions that go with them. For anyone building a small wardrobe rather than a large one, the dress is the efficient purchase: one item, one decision, and it works under the jacket. The trade-off is fit — a dress in a knit has to be right at the shoulder and the hip at the same time, which is exactly why trying the tank first is worth the wait.</p>
+        <h2>The $295 Jacket Is the Only Statement Piece</h2>
+        <p>The Brushstroke Woven Jacquard Jacket at $295, in Holiday and in Gold, is the piece that changes the register of everything under it. That is also why it should be bought last, not first. A jacket like this earns its price when it has three things to sit over — the tank and pants, the skirt, the dress — and it is an expensive mistake if the wardrobe underneath it does not yet exist.</p>
+        <h2>Sizing Is a Question for the Sizer, Not the Label</h2>
+        <p>The plus-size range is cut as a plus-size range, which means the number on the label will not match the number in a straight-size brand you own. Reviews on the page describe ordering the size recommended by the Ming Wang sizer and finding it correct, and that is the procedure worth following: put your measurements into the sizer, take its answer, and ignore the size you wear elsewhere. Knit garments also relax with wear, so a fit that is slightly close at the first try is usually the right one.</p>
+        <h2>Shipping and the First-Order Discount</h2>
+        <p>The site offers complimentary shipping on all orders and 20% off a first order. Those two together define the sensible first purchase: one order, several pieces, discount applied once. Because shipping is complimentary regardless of basket size, there is no reason to pad an order to reach a threshold — the only reason to buy several pieces at once is that the discount applies once and the fit question is easier to answer with two tops than with one.</p>
+        <ul>
+            <li>Use the sizer before choosing a size, and note the measurements it asks for.</li>
+            <li>Buy the tank and one bottom first if the fabric is new to you.</li>
+            <li>Put several pieces in the first order, since the 20% applies once.</li>
+            <li>Do not pad the basket for shipping — it is complimentary either way.</li>
+            <li>Try everything with the tags on, in one session, in good light.</li>
+        </ul>
+        <blockquote><p>Buy the base pieces first and the jacket last; a statement layer only works over a wardrobe that already exists.</p></blockquote>
+        <h2>What to Skip</h2>
+        <p>Skip the jacket before the base pieces. Skip a second colour of the tank before the first has been worn. Skip the lined versions of the pants and the skirt unless the extra structure is the reason you want them — the unlined pants at $215 and the lined ankle pants at $255 are close enough in price that the choice should be about how they hang, not about the number. And skip buying a size up on the assumption that knit shrinks; it usually relaxes instead.</p>
+        <h2>A First Order That Works</h2>
+        <p>One tank in the tone you will actually wear, one bottom in the shape your week needs, and the total kept small enough that a fit problem is a minor annoyance rather than a return. Use the 20% on that order, keep the complimentary shipping for later orders, and let the dress and the jacket wait until the first two pieces have been through a wash and a full day of wear. That sequence costs nothing and answers every question the product page cannot.</p>
+        <h2>The Short Version</h2>
+        <p>The range is a system: tank at $155 to $160, bottom at $185 to $215, dress at $250, jacket at $295. Start with a tank and one bottom, use the sizer to pick the size, spend the first-order discount once and deliberately, and add the dress and the jacquard jacket when there is something for them to sit over.</p>
+        <div class="buy-block">
+            <p><a class="btn-grad" href="https://www.linkbux.com/track/494fbhb9AJlBgmYh56XPejyAsCBM81y2x8akm5flI0YngUsDduKKxmBaz8NIuOx180piN4aGEUMnxco_aK7I_c?url=https%3A%2F%2Fwww.mingwangknits.com" target="_blank" rel="sponsored nofollow noopener">Shop Ming Wang</a></p>
+        </div>
+        <p>Piece names, the prices quoted, complimentary shipping, the 20% first-order offer and the sizer reference were as shown on the page at the time of writing. Stock and offers change, so confirm the current details before ordering.</p>
+        <p style="font-size:13px;color:#888;">Mingwang 的內容與價格以官網即時顯示為準（<a href="https://www.linkbux.com/track/494fbhb9AJlBgmYh56XPejyAsCBM81y2x8akm5flI0YngUsDduKKxmBaz8NIuOx180piN4aGEUMnxco_aK7I_c?url=https%3A%2F%2Fwww.mingwangknits.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>AuroraPicks Reviews</h4>
+                <p>Independent product journalism for tech, wellness and everyday gear across North America and Europe. Full honesty, zero hype.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Audio & Tech</a>
+                <a href="#">Health & Wellness</a>
+                <a href="#">Kitchen & Home</a>
+                <a href="#">Everyday Carry</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 AuroraPicks Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

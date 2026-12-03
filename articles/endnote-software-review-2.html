@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving to EndNote: the four tests worth running first | AuroraPicks Reviews</title>
+    <meta name="description" content="Switching reference managers is a migration, not a download. Four tests on capture, styles, sync and collaboration that show whether EndNote fits your library.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-deep: #0A0617;
+            --glass: rgba(255,255,255,0.06);
+            --glass-border: rgba(255,255,255,0.15);
+            --violet: #A78BFA;
+            --pink: #F472B6;
+            --cyan: #7DE3F4;
+            --text: #ECE9F7;
+            --muted: #9B94B8;
+            --grad: linear-gradient(100deg, #A78BFA 0%, #F472B6 45%, #7DE3F4 100%);
+            --transition: all 0.35s ease;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Space Grotesk', sans-serif; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(10,6,23,0.6);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo {
+            font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700;
+            text-decoration: none;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .nav-links a { color: var(--muted); text-decoration: none; margin-left: 30px; font-size: 15px; transition: var(--transition); }
+        .nav-links a:hover { color: var(--cyan); }
+        .article-wrap { max-width: 820px; margin: 60px auto; }
+        .post-meta { color: var(--cyan); font-size: 14px; margin-bottom: 20px; }
+        .article-wrap h1 { font-size: 42px; line-height: 1.25; margin-bottom: 30px; color: #fff; }
+        .article-body p { font-size: 17px; margin-bottom: 22px; }
+        .article-body h2 {
+            font-size: 27px; margin: 44px 0 20px;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 40px 0; padding: 30px;
+            background: var(--glass); border: 1px solid var(--glass-border); border-radius: 16px;
+        }
+        .pros h3 { color: #7DE3F4; margin-bottom: 14px; }
+        .cons h3 { color: #F472B6; margin-bottom: 14px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 6px; }
+        .buy-block {
+            text-align: center; padding: 44px;
+            background: var(--glass); border: 1px solid rgba(244,114,182,0.4);
+            border-radius: 18px; margin: 50px 0;
+        }
+        .buy-block h3 { margin-bottom: 16px; font-size: 26px; color: #fff; }
+        .buy-block p { color: var(--muted); margin-bottom: 8px; }
+        .btn-grad {
+            display: inline-block; margin-top: 18px; padding: 16px 44px;
+            background: var(--grad); color: #0A0617; text-decoration: none;
+            font-weight: 700; border-radius: 40px; transition: var(--transition);
+        }
+        .btn-grad:hover { transform: translateY(-3px); box-shadow: 0 12px 34px rgba(244,114,182,0.4); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 26px; margin-bottom: 24px; color: #fff; }
+        .related-posts a { color: var(--cyan); text-decoration: none; display: block; margin-bottom: 8px; }
+        .related-posts a:hover { text-shadow: 0 0 14px rgba(125,227,244,0.6); }
+        footer {
+            border-top: 1px solid var(--glass-border); padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { color: #fff; margin-bottom: 18px; font-size: 16px; }
+        .footer-col p { color: var(--muted); font-size: 14px; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--pink); }
+        .copyright { text-align: center; color: var(--muted); font-size: 13px; padding-top: 18px; border-top: 1px solid var(--glass-border); }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:30px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">AuroraPicks</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 16, 2026 | Category: Software</div>
+    <h1>Moving to EndNote: the four tests worth running first</h1>
+
+    <div class="article-body">
+        <p>Nobody loses a research project because the reference manager looked wrong in a screenshot. They lose it during the migration, when an old library of PDFs and notes has to land somewhere new and every citation in a half-finished manuscript still has to resolve. So the honest way to evaluate EndNote is to evaluate the move, not the marketing page.</p>
+        <h2>What a migration actually costs</h2>
+        <p>Four things travel with you, and only one of them is a file. There are the PDFs themselves, the metadata attached to them, the citation fields already embedded in documents you have written, and the co-authors who will keep sending you drafts. A trial that ignores the last two feels wonderful and tells you nothing, because they are exactly where a switch goes wrong six weeks later.</p>
+        <h2>Test one: does capture work on your sources</h2>
+        <p>One-Click Capture is the feature that decides whether the migration takes an afternoon or a month. Pick ten sources you cite constantly, deliberately mixed: a journal article behind a paywall, a DOI, a book chapter, a government PDF, a web page that may not exist next year. Run them through capture and look at what arrives. Title and author are the easy part. The tells are the year, the volume and issue, the page range, and whether the PDF is attached or merely linked. If five of your ten come back clean, you have a data-entry project on your hands, not a migration.</p>
+        <h2>Test two: do your styles resolve</h2>
+        <p>Citation Styles is listed as a headline capability, and the only meaningful test is your own submission targets. Take a manuscript you have already sent somewhere, reformat its bibliography with the style that journal required, and read the output line by line. Then do it again for a second journal. Reference managers tend to be fine at the common case and interesting at the edges: corporate authors, translated titles, preprints, chapters with editors, sources with no date. Those edges are where a switch becomes visible to an editor.</p>
+        <h2>Test three: sync behaves under pressure</h2>
+        <p>Cloud Sync sounds like a checkbox until you are on a train with no signal, or working on a desktop and a laptop in the same week. Check three situations before you trust it: the same library open on two machines, a long editing session that drops offline, and a restore after a mistake. Smart Organization is worth testing at the same time, because tags and groups that make sense at 200 references usually need rewriting at 2,000, and it is cheaper to design them once at the start than to reorganise a live library.</p>
+        <h2>Test four: a co-author joins the library</h2>
+        <p>Team Collaboration is the feature most likely to be bought for one person and then used by three. Before you commit, invite the person you actually write with, not a colleague who happens to be nearby, and find out what they see. Can they add a reference without breaking your grouping? Can they edit a note? Does the shared library merge cleanly with their own? If a collaborator uses a different manager entirely, that is the scenario to rehearse, because it is the one that will happen.</p>
+        <table>
+            <thead><tr><th>Test</th><th>Pass condition</th><th>Where it usually fails</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>One-Click Capture</td><td>Eight of ten real sources arrive with correct metadata and an attached file.</td><td>Paywalled PDFs and institutional repositories.</td></tr>
+            <tr>
+            <td>Citation Styles</td><td>Two target journals format correctly, including awkward source types.</td><td>Corporate authors, translated titles, undated web pages.</td></tr>
+            <tr>
+            <td>Cloud Sync</td><td>Two machines, one offline session, one restore, no duplicates.</td><td>Conflicting edits made on the same day.</td></tr>
+            <tr>
+            <td>Team Collaboration</td><td>A co-author adds and edits without damaging the shared structure.</td><td>Mixed tools on the same manuscript.</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkbux.com/track/a69dEwPGtN_bzRk6iy1A9d9Y07GefHXyEuXlWi2x_a9R2RuLrTXw7s3euX6vQhXhLt3Uaqk1by72rNb_aoz5w_c_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Endnote</a>.</p>
+        <h2>The order that avoids a second migration</h2>
+        <p>Import first, clean second, re-link third, commit last. Importing everything at once is tempting and usually produces a library with three copies of every paper, one from each tool it has lived in. Import a single project, deduplicate by DOI, and fix the metadata while the pile is small enough to handle. Then take one completed manuscript and re-link its citations to the new library. That document is your proof: if it still builds a correct bibliography, the migration has worked, and if it does not, you have lost a day rather than a thesis.</p>
+        <h2>Seamless Integration is a claim about your word processor</h2>
+        <p>The page lists Seamless Integration as a feature, which in practice means the writing tool you already use. Test it in the application you write in daily, with a document that already contains citations from your old manager. Watch what happens to the field codes. A manager that formats perfectly in a fresh document but mangles an inherited one will cost you an afternoon per chapter, and that cost never appears in a feature comparison.</p>
+        <h2>Four signs the migration is going badly</h2>
+        <ul>
+            <li>A citation reformats to the wrong style after a copy and paste. That is a field-code problem, and it will repeat in every chapter.</li>
+            <li>Duplicates return after every sync. Usually the library has been imported twice, from two different managers, and both copies are now authoritative.</li>
+            <li>A co-author cannot open the shared library without an account of their own. Collaboration that depends on everyone joining first rarely survives a deadline.</li>
+            <li>Notes live in a separate application. Decide where reading notes belong before the move, because they are the part nobody migrates twice.</li>
+        </ul>
+        <blockquote><p>A trial tells you whether you like a reference manager. A migration tells you whether you can keep your work. Only one of those is worth a week.</p></blockquote>
+        <h2>What the front page does not answer</h2>
+        <p>The homepage is organised by audience rather than by price: Individuals, Universities & Libraries, Organizations & Government, with the sales mailbox for the institutional routes. There is no figure to compare, which is normal for software sold by seat and by term, and it means the cost question needs a seat count before it can be answered. For a single researcher, the individual route is the one to follow; for a lab or a library, the conversation starts with the address on the page and the four tests above, already run.</p>
+        <div class="buy-block">
+            <p><a class="btn-grad" href="https://www.linkbux.com/track/a69dEwPGtN_bzRk6iy1A9d9Y07GefHXyEuXlWi2x_a9R2RuLrTXw7s3euX6vQhXhLt3Uaqk1by72rNb_aoz5w_c_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">Try EndNote</a></p>
+        </div>
+        <p>Ten sources, two journals, two machines, one co-author. If those four tests pass on your own material, the switch is a week of tidying. If they fail, you have found out in a week instead of a semester, and you still have your old library intact.</p>
+        <p style="font-size:13px;color:#888;">Endnote 的內容與價格以官網即時顯示為準（<a href="https://www.linkbux.com/track/a69dEwPGtN_bzRk6iy1A9d9Y07GefHXyEuXlWi2x_a9R2RuLrTXw7s3euX6vQhXhLt3Uaqk1by72rNb_aoz5w_c_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>AuroraPicks Reviews</h4>
+                <p>Independent product journalism for tech, wellness and everyday gear across North America and Europe. Full honesty, zero hype.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Audio & Tech</a>
+                <a href="#">Health & Wellness</a>
+                <a href="#">Kitchen & Home</a>
+                <a href="#">Everyday Carry</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 AuroraPicks Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

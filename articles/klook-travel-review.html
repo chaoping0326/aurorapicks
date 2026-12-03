@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusions and Cancellations: What the Price Leaves Out | AuroraPicks Reviews</title>
+    <meta name="description" content="Entry, transfers, gratuities and cut-off times: how to read the exclusion and cancellation lines on a booking before paying, and what to do when plans move.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-deep: #0A0617;
+            --glass: rgba(255,255,255,0.06);
+            --glass-border: rgba(255,255,255,0.15);
+            --violet: #A78BFA;
+            --pink: #F472B6;
+            --cyan: #7DE3F4;
+            --text: #ECE9F7;
+            --muted: #9B94B8;
+            --grad: linear-gradient(100deg, #A78BFA 0%, #F472B6 45%, #7DE3F4 100%);
+            --transition: all 0.35s ease;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Space Grotesk', sans-serif; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(10,6,23,0.6);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo {
+            font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700;
+            text-decoration: none;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .nav-links a { color: var(--muted); text-decoration: none; margin-left: 30px; font-size: 15px; transition: var(--transition); }
+        .nav-links a:hover { color: var(--cyan); }
+        .article-wrap { max-width: 820px; margin: 60px auto; }
+        .post-meta { color: var(--cyan); font-size: 14px; margin-bottom: 20px; }
+        .article-wrap h1 { font-size: 42px; line-height: 1.25; margin-bottom: 30px; color: #fff; }
+        .article-body p { font-size: 17px; margin-bottom: 22px; }
+        .article-body h2 {
+            font-size: 27px; margin: 44px 0 20px;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 40px 0; padding: 30px;
+            background: var(--glass); border: 1px solid var(--glass-border); border-radius: 16px;
+        }
+        .pros h3 { color: #7DE3F4; margin-bottom: 14px; }
+        .cons h3 { color: #F472B6; margin-bottom: 14px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 6px; }
+        .buy-block {
+            text-align: center; padding: 44px;
+            background: var(--glass); border: 1px solid rgba(244,114,182,0.4);
+            border-radius: 18px; margin: 50px 0;
+        }
+        .buy-block h3 { margin-bottom: 16px; font-size: 26px; color: #fff; }
+        .buy-block p { color: var(--muted); margin-bottom: 8px; }
+        .btn-grad {
+            display: inline-block; margin-top: 18px; padding: 16px 44px;
+            background: var(--grad); color: #0A0617; text-decoration: none;
+            font-weight: 700; border-radius: 40px; transition: var(--transition);
+        }
+        .btn-grad:hover { transform: translateY(-3px); box-shadow: 0 12px 34px rgba(244,114,182,0.4); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 26px; margin-bottom: 24px; color: #fff; }
+        .related-posts a { color: var(--cyan); text-decoration: none; display: block; margin-bottom: 8px; }
+        .related-posts a:hover { text-shadow: 0 0 14px rgba(125,227,244,0.6); }
+        footer {
+            border-top: 1px solid var(--glass-border); padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { color: #fff; margin-bottom: 18px; font-size: 16px; }
+        .footer-col p { color: var(--muted); font-size: 14px; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--pink); }
+        .copyright { text-align: center; color: var(--muted); font-size: 13px; padding-top: 18px; border-top: 1px solid var(--glass-border); }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:30px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">AuroraPicks</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 28, 2026 | Category: Travel</div>
+    <h1>Exclusions and Cancellations: What the Price Leaves Out</h1>
+
+    <div class="article-body">
+        <p>Two lines on a booking page do more damage than the price: the one that lists what is not included, and the one that says when a cancellation stops being possible. Both are written in smaller type than the photograph, and both are usually read after payment rather than before it. Klook's home page opens with "Your world of joy" and two doors — "Things to do" and "Nearby Hotels & Places to Stay" — and behind each door sits the same pair of questions: what does this price leave out, and what happens if I cannot go.</p>
+        <h2>What the price leaves out, and why it comes back</h2>
+        <p>Every listing has inclusions and exclusions, and it is the exclusions that turn a cheap ticket into an average day. Entry is usually the included part. Transport to the site, a meal, a locker, a guide's gratuity, a compulsory shuttle inside a park, a deposit for equipment — those are the lines that reappear as cash at the venue. None of them is hidden; they are written on the listing, one scroll below the button that everyone presses.</p>
+        <table>
+            <thead><tr><th>Line to find</th><th>What it usually means</th><th>What it costs if you miss it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Not included: transport</td><td>Getting to the meeting point is your problem</td><td>A taxi at the last minute</td></tr>
+            <tr>
+            <td>Not included: meals and drinks</td><td>The set menu is extra, often paid on site</td><td>A day budgeted on the ticket price</td></tr>
+            <tr>
+            <td>Not included: gratuities</td><td>Tips are expected, not billed</td><td>Cash you did not withdraw</td></tr>
+            <tr>
+            <td>Deposit or equipment hire</td><td>Refundable or not, stated per listing</td><td>A second payment at the counter</td></tr>
+            <tr>
+            <td>Optional add-on</td><td>A better seat, a photo, an upgrade</td><td>The base product is all you bought</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkbux.com/track/93c8gDsCZsZQhRZGqbhwcODEgf8V39uW9tPm8E_a9gDQcjRao_awdEXNUG2nYNcOfWxM5jfXFZzKh832CFHVwkOmX0fO7sABuY?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <h2>The distinction people miss: not included, not permitted</h2>
+        <p>An exclusion is not always about money. Some listings exclude categories of guest, items or behaviour: age limits on a ride, a minimum age for a dive, no outside food, no tripods, no bare feet, no luggage in a locker room. Those rules are also written in the listing, and they are not negotiable at the gate. Booking four adult tickets for a family with a nine-year-old, or arriving with a suitcase for a tour that has nowhere to keep it, is the same mistake in two forms: the product was never the right one.</p>
+        <p>The practical version of this check is short. Read the exclusion block and ask of each line: does this cost me money, or does it stop me entering? The first kind you can budget for. The second kind means you should be looking at a different option, and no amount of careful planning around the edges will fix it.</p>
+        <h2>Cancellation is a window with an edge</h2>
+        <p>Cancellation terms belong to the option, not to the platform. The listing states a cut-off: how many hours before the start a cancellation is accepted, and whether the date can be moved instead. Inside the window the money usually comes back; outside it, the voucher keeps its value and loses its use. Two options on the same page can carry different cut-offs, which is why a flexible option at a slightly higher price is often the cheaper one when a connecting flight is involved.</p>
+        <p>Read the cut-off in the unit the listing uses, then convert it into a local time you will remember. Thirty-six hours before a nine in the morning start is not the same evening as thirty-six hours before an eight in the evening start.</p>
+        <h2>Deposits, no-shows and the line nobody reads</h2>
+        <p>Some products take a deposit rather than the full amount, and the balance is paid on arrival. Others are simply non-refundable once confirmed. A no-show is treated as a cancellation made too late, which means the money is gone even though nothing happened. If the plan is fragile — a ferry, a flight, a child who may be ill — pay for the option whose terms match that fragility rather than the one with the lowest headline price.</p>
+        <p>There is one more line worth finding: what the operator does when they cancel. Weather, minimum numbers and technical problems are the usual reasons, and a listing that states the alternative — a later slot, a different day, a refund — tells you how the day will end if it does not start.</p>
+        <h2>Read the listing in this order</h2>
+        <p>The order matters, because each line changes the value of the one before it.</p>
+        <ul>
+            <li>Inclusions: what the ticket actually gets you into, and for how long.</li>
+            <li>Exclusions: the money lines, counted in cash rather than assumed away.</li>
+            <li>Rules: age, height, dress, luggage and behaviour limits that can stop entry.</li>
+            <li>Cut-off: how many hours before the start a cancellation is accepted.</li>
+            <li>Date change: whether the booking can be moved instead of cancelled.</li>
+            <li>Payment: deposit now or full amount, and what is paid on arrival.</li>
+            <li>Voucher format: phone, print, or exchanged for a paper ticket at a counter.</li>
+        </ul>
+        <h2>The discount banner and the real total</h2>
+        <p>Banners such as "At least 10% off" and the small figures inside listings — a <strong>$5</strong> card, for example — describe a promotion and a fragment of a price, not your total. Add the exclusions you now know about to the option price you selected, and compare that number with the alternative you were considering. A discounted ticket that excludes the transfer is often more expensive than a full-price ticket that includes it.</p>
+        <h2>When the plan is likely to move</h2>
+        <p>If you are booking more than a month ahead, or the trip depends on another booking, assume something will move. In that case the flexible option is not an upsell; it is insurance with a stated price. The same logic applies to the "Nearby Hotels & Places to Stay" tab, where a room rate carries its own cut-off and usually its own city tax, paid on arrival.</p>
+        <blockquote><p>The price on the button is an invitation. The exclusion and cancellation lines are the contract.</p></blockquote>
+        <h2>Three confirmations before you pay</h2>
+        <p>A booking that fits your plan is made of three confirmations: the option includes what you need, the exclusions are affordable once counted, and the cut-off sits later than your last possible change of mind. Answer those three and the rest is routine.</p>
+        <div class="buy-block">
+            <p><a class="btn-grad" href="https://www.linkbux.com/track/93c8gDsCZsZQhRZGqbhwcODEgf8V39uW9tPm8E_a9gDQcjRao_awdEXNUG2nYNcOfWxM5jfXFZzKh832CFHVwkOmX0fO7sABuY?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Read Klook listings</a></p>
+        </div>
+        <p>Terms, inclusions and cut-offs are stated per product and per option, and they change with the date, so read the listing for the date you are actually booking. <strong>Two minutes on the exclusion and cancellation lines saves more than the discount you were chasing.</strong></p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://www.linkbux.com/track/93c8gDsCZsZQhRZGqbhwcODEgf8V39uW9tPm8E_a9gDQcjRao_awdEXNUG2nYNcOfWxM5jfXFZzKh832CFHVwkOmX0fO7sABuY?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>AuroraPicks Reviews</h4>
+                <p>Independent product journalism for tech, wellness and everyday gear across North America and Europe. Full honesty, zero hype.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Audio & Tech</a>
+                <a href="#">Health & Wellness</a>
+                <a href="#">Kitchen & Home</a>
+                <a href="#">Everyday Carry</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 AuroraPicks Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>
