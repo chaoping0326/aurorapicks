@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grunt Style: the $75 line decides how many tees you buy | AuroraPicks Reviews</title>
+    <meta name="description" content="Christmas tees from $17.99, free shipping at $75, boyfriend fit versus slim fit and why RED Friday is not just a red shirt: how to order without padding.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-deep: #0A0617;
+            --glass: rgba(255,255,255,0.06);
+            --glass-border: rgba(255,255,255,0.15);
+            --violet: #A78BFA;
+            --pink: #F472B6;
+            --cyan: #7DE3F4;
+            --text: #ECE9F7;
+            --muted: #9B94B8;
+            --grad: linear-gradient(100deg, #A78BFA 0%, #F472B6 45%, #7DE3F4 100%);
+            --transition: all 0.35s ease;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text);
+            line-height: 1.8;
+        }
+        h1,h2,h3,h4 { font-family: 'Space Grotesk', sans-serif; }
+        .container { max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+        header {
+            position: sticky; top: 0; z-index: 999;
+            background: rgba(10,6,23,0.6);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo {
+            font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700;
+            text-decoration: none;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .nav-links a { color: var(--muted); text-decoration: none; margin-left: 30px; font-size: 15px; transition: var(--transition); }
+        .nav-links a:hover { color: var(--cyan); }
+        .article-wrap { max-width: 820px; margin: 60px auto; }
+        .post-meta { color: var(--cyan); font-size: 14px; margin-bottom: 20px; }
+        .article-wrap h1 { font-size: 42px; line-height: 1.25; margin-bottom: 30px; color: #fff; }
+        .article-body p { font-size: 17px; margin-bottom: 22px; }
+        .article-body h2 {
+            font-size: 27px; margin: 44px 0 20px;
+            background: var(--grad);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .pros-cons {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 40px 0; padding: 30px;
+            background: var(--glass); border: 1px solid var(--glass-border); border-radius: 16px;
+        }
+        .pros h3 { color: #7DE3F4; margin-bottom: 14px; }
+        .cons h3 { color: #F472B6; margin-bottom: 14px; }
+        .pros p, .cons p { color: var(--muted); font-size: 15px; margin-bottom: 6px; }
+        .buy-block {
+            text-align: center; padding: 44px;
+            background: var(--glass); border: 1px solid rgba(244,114,182,0.4);
+            border-radius: 18px; margin: 50px 0;
+        }
+        .buy-block h3 { margin-bottom: 16px; font-size: 26px; color: #fff; }
+        .buy-block p { color: var(--muted); margin-bottom: 8px; }
+        .btn-grad {
+            display: inline-block; margin-top: 18px; padding: 16px 44px;
+            background: var(--grad); color: #0A0617; text-decoration: none;
+            font-weight: 700; border-radius: 40px; transition: var(--transition);
+        }
+        .btn-grad:hover { transform: translateY(-3px); box-shadow: 0 12px 34px rgba(244,114,182,0.4); }
+        .related-posts { margin-top: 70px; }
+        .related-posts h2 { font-size: 26px; margin-bottom: 24px; color: #fff; }
+        .related-posts a { color: var(--cyan); text-decoration: none; display: block; margin-bottom: 8px; }
+        .related-posts a:hover { text-shadow: 0 0 14px rgba(125,227,244,0.6); }
+        footer {
+            border-top: 1px solid var(--glass-border); padding: 56px 0 30px; margin-top: 80px;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+        .footer-col h4 { color: #fff; margin-bottom: 18px; font-size: 16px; }
+        .footer-col p { color: var(--muted); font-size: 14px; }
+        .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 10px; font-size: 14px; transition: var(--transition); }
+        .footer-col a:hover { color: var(--pink); }
+        .copyright { text-align: center; color: var(--muted); font-size: 13px; padding-top: 18px; border-top: 1px solid var(--glass-border); }
+        @media(max-width:768px){ .pros-cons{grid-template-columns:1fr;} .footer-grid{grid-template-columns:1fr 1fr;} .article-wrap h1{font-size:30px;} }
+        @media(max-width:600px){ .footer-grid{grid-template-columns:1fr;} .nav-links{display:none;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">AuroraPicks</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 10, 2026 | Category: Apparel</div>
+    <h1>Grunt Style: the $75 line decides how many tees you buy</h1>
+
+    <div class="article-body">
+        <p>Four Christmas tees at $17.99 come to $71.96, which is $3.04 short of the free-shipping line. That is the arithmetic the Grunt Style page sets up: Christmas designs starting at $17.99, orders of $75 and over shipping free, and a shipping cut-off that makes the whole thing urgent. <strong>You will buy the fifth shirt.</strong> The only question is whether you choose it or the cart chooses it for you.</p>
+        <p>It is worth naming what that fifth shirt usually is: the cheapest thing on the page, in a colour nobody wanted. The line is a useful nudge when the extra item is one you would have bought anyway and an expensive one when it is not.</p>
+        <h2>The $75 line sets the order size</h2>
+        <p>Below $75 you pay shipping on top; above it you do not. With tees clustered between about $18 and $20, the threshold is roughly four shirts, which is also about the number of shirts most people actually want. That coincidence is convenient. Fill the cart to four, read the total, and decide from there: if it is already over $75, stop, and if it is $71.96, choose the fifth shirt deliberately rather than grabbing the cheapest item in the sale.</p>
+        <h2>Fit before graphic</h2>
+        <p>The women's side names two distinct cuts: the Women's Mission RED Boyfriend Fit and the Women's Basic Non-Rifle Slim Fit. Those are two different garments sharing one design vocabulary, and the difference decides whether the shirt gets worn. Boyfriend fit reads looser through the body; slim fit is close and works on its own. On the men's side the shirts are listed by design and colourway rather than by cut, so the design name is the only handle you get, which makes it worth opening the product page for the fit note before choosing between two designs at the same price.</p>
+        <h2>Which collections are worth the browse</h2>
+        <table>
+            <thead><tr><th>Collection</th><th>What it is</th><th>Worth it if</th><th>Skip if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Operation Silent Night</td><td>The Christmas designs, starting at $17.99</td><td>You are ordering before the 12/13 cut-off</td><td>The shirt is needed after Christmas</td></tr>
+            <tr>
+            <td>Cinema Series</td><td>Designs built around film references</td><td>You want a graphic that reads as a joke</td><td>You want something plain</td></tr>
+            <tr>
+            <td>Historic Playmakers</td><td>Sports-history designs</td><td>You are buying for a fan of the reference</td><td>You do not know the reference</td></tr>
+            <tr>
+            <td>R.E.D and RED Friday</td><td>Red pieces tied to remembering the deployed</td><td>The red is the point</td><td>You just want a red shirt</td></tr>
+            <tr>
+            <td>Best Sellers</td><td>The designs that keep selling</td><td>You want the safest choice</td><td>You want something nobody else has</td></tr>
+            <tr>
+            <td>Button Downs and Polos</td><td>Non-tee tops</td><td>The gift is for someone who does not wear tees</td><td>The budget is one tee</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkbux.com/track/f4ddiadZruN00vIdYrXrMup4oqnwdSSPYE_ajufgel7Za6wBAty3AYZei3YhU3Ly6JdvDu5_broP4_c?url=https%3A%2F%2Fwww.gruntstyle.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gruntstyle</a>.</p>
+        <p>The table is about intent, not quality. A Christmas tee at $17.99 and a flash-sale tee are the same kind of purchase; a polo is a different one, and so is a hat.</p>
+        <h2>RED Friday is a different kind of red</h2>
+        <p>The RED Friday pieces, the tee in Midnight Navy, the Cruiser Polo in Heather Red, the Mission RED tee and the women's boyfriend-fit version, belong to a set of designs about remembering the deployed. The colour is the message rather than a colourway, which is why buying one because red happens to suit you tends to feel wrong later. If the meaning is the reason, buy it. If it is not, the Cinema Series or the Best Sellers will do the same job in a colour you chose on purpose.</p>
+        <h2>Club Grunt Style versus the threshold</h2>
+        <p>Club Grunt Style advertises free shipping on every order plus exclusive designs, alongside the standard rule that orders of $75 or more ship free. The two promises answer different questions. The threshold is about one order; the club is about a year. If you are buying five shirts as gifts in December, the threshold does the job. If you buy a shirt every couple of months, the club is the version of free shipping that does not require padding a cart in December.</p>
+        <h2>What the trust badges are actually saying</h2>
+        <p>Three claims sit under the homepage: over 11 million patriots served, veteran operated, and officially licensed. The first is a cumulative customer count, the second describes who runs the company, and the third means the designs that reference a film, a team or a unit are licensed rather than borrowed. Only the third changes a purchase decision directly, because it is the difference between a graphic that can still be sold next year and one that disappears after a legal letter. If a design references something you recognise, the licensed claim is the reason it exists at all.</p>
+        <h2>Hats and polos are not tee filler</h2>
+        <p>Hats and the button downs and polos sit in the same navigation as the tees, but they behave differently in a basket. A hat is the cheapest way to cross $75 and the least considered purchase on the page. A polo is a genuine alternative for someone who does not wear graphics. Neither belongs in a tee order as filler: if the order is four tees plus a hat, the hat is the fifth shirt in disguise, and it will be the item you stop wearing first.</p>
+        <h2>What to skip</h2>
+        <ul>
+            <li>A filler item added to reach $75 when the fifth shirt is one you would not wear.</li>
+            <li>Two tees with the same graphic in different colourways.</li>
+            <li>A Christmas design ordered after the 12/13 cut-off if it is meant as a gift.</li>
+            <li>A hat or a polo dropped into a tee order just to cross the line.</li>
+            <li>A red shirt bought for the colour when the collection is about the meaning.</li>
+        </ul>
+        <blockquote><p>The free-shipping line is useful when the fifth shirt is one you wanted. It is expensive when it is one you found.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Pick four designs, check the total, and stop if it clears $75. If it is short, add the fifth shirt you actually liked rather than the cheapest one on the page. Choose the women's cut by name, boyfriend fit or slim fit, before the graphic, and open the product page for the fit note on the men's designs. Use Operation Silent Night for the Christmas order and check the cut-off before committing. And if you buy through the year rather than in one December order, compare the club against the threshold instead of assuming they are the same offer.</p>
+        <div class="buy-block">
+            <p><a class="btn-grad" href="https://www.linkbux.com/track/f4ddiadZruN00vIdYrXrMup4oqnwdSSPYE_ajufgel7Za6wBAty3AYZei3YhU3Ly6JdvDu5_broP4_c?url=https%3A%2F%2Fwww.gruntstyle.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Grunt Style</a></p>
+        </div>
+        <p>Prices, shipping thresholds and cut-off dates are as shown on the site and change through the season, so check the current banners and the cart before ordering.</p>
+        <p style="font-size:13px;color:#888;">Gruntstyle 的內容與價格以官網即時顯示為準（<a href="https://www.linkbux.com/track/f4ddiadZruN00vIdYrXrMup4oqnwdSSPYE_ajufgel7Za6wBAty3AYZei3YhU3Ly6JdvDu5_broP4_c?url=https%3A%2F%2Fwww.gruntstyle.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>AuroraPicks Reviews</h4>
+                <p>Independent product journalism for tech, wellness and everyday gear across North America and Europe. Full honesty, zero hype.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Audio & Tech</a>
+                <a href="#">Health & Wellness</a>
+                <a href="#">Kitchen & Home</a>
+                <a href="#">Everyday Carry</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 AuroraPicks Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>
